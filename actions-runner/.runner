@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 2,
+  "agentName": "VS",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus15.actions.githubusercontent.com/jb0fIjTkOHzwAQglOC9feYs8uuOrQITkdwZ9UOBzBgqP7P06TJ/",
+  "gitHubUrl": "https://github.com/usamabinarshad/DevOps",
+  "workFolder": "_work",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}
